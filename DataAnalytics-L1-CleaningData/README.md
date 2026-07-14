@@ -1,4 +1,4 @@
-# Data Analytics — Level 1, Task 3: Cleaning Data
+# Data Analytics - Level 1, Task 3: Cleaning Data
 
 ## Objective
 Take a deliberately messy dataset and systematically transform it into a clean, analysis-ready
@@ -8,17 +8,17 @@ dataset, documenting every decision along the way.
 Python, pandas, numpy, Jupyter Notebook
 
 ## Files
-- `Cleaning_Data.ipynb` — full, executed notebook with all cleaning steps and justifications
-- `messy_customer_data.csv` — the raw, intentionally messy input dataset
-- `cleaned_customer_data.csv` — the final cleaned output (produced by running the notebook)
+- `Cleaning_Data.ipynb` - full, executed notebook with all cleaning steps and justifications
+- `messy_customer_data.csv` - the raw, intentionally messy input dataset
+- `cleaned_customer_data.csv` - the final cleaned output (produced by running the notebook)
 
 ## What's covered
 - Data quality report: nulls per column, duplicate count, dtype issues, value-range anomalies
 - Duplicate row removal
 - Standardisation of inconsistent categorical text (`gender`, `country` casing/variants)
 - Mixed date-format parsing (`signup_date` had 4 different string formats)
-- Missing data handling — median imputation for skewed numeric fields, mode imputation for
-  categorical fields, explicit placeholder for unrecoverable identifier-like fields — each
+- Missing data handling - median imputation for skewed numeric fields, mode imputation for
+  categorical fields, explicit placeholder for unrecoverable identifier-like fields - each
   choice justified in a markdown cell
 - Outlier detection and handling using the IQR method (capping invalid ages and extreme
   purchase amounts rather than deleting rows)
@@ -31,7 +31,7 @@ Python, pandas, numpy, Jupyter Notebook
 pip install pandas numpy jupyter
 jupyter notebook Cleaning_Data.ipynb
 ```
-Or open directly — the notebook is already fully executed with all outputs saved.
+Or open directly - the notebook is already fully executed with all outputs saved.
 
 ## Note on data
 `messy_customer_data.csv` was synthetically generated with realistic, intentional "mess"

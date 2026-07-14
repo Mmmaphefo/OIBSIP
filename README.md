@@ -1,5 +1,4 @@
-
-# OIBSIP — Oasis Infobyte Summer Internship Program
+# OIBSIP - Oasis Infobyte Summer Internship Program
 
 This repository contains my completed task submissions for the Oasis Infobyte Summer Internship
 Program.
@@ -26,7 +25,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 jupyter notebook
 ```
 Then open the `.ipynb` file inside the relevant task folder. All notebooks are already fully
-executed, so outputs are visible without re-running — re-run only if you want to verify the
+executed, so outputs are visible without re-running - re-run only if you want to verify the
 code yourself.
 
 ## Contact

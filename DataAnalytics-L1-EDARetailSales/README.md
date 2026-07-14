@@ -1,4 +1,4 @@
-# Data Analytics — Level 1, Task 1: EDA on Retail Sales Data
+# Data Analytics - Level 1, Task 1: EDA on Retail Sales Data
 
 ## Objective
 Perform a thorough Exploratory Data Analysis on a retail sales dataset to uncover patterns,
@@ -8,9 +8,9 @@ customer behaviour trends, and actionable business insights.
 Python, pandas, matplotlib, seaborn, Jupyter Notebook
 
 ## Files
-- `EDA_Retail_Sales.ipynb` — full, executed notebook with all analysis, visualisations, and
+- `EDA_Retail_Sales.ipynb` - full, executed notebook with all analysis, visualisations, and
   written observations
-- `retail_sales.csv` — dataset used (order-level transaction log, 3,000 orders, 2023–2024,
+- `retail_sales.csv` - dataset used (order-level transaction log, 3,000 orders, 2023 - 2024,
   ~900 customers, 5 product categories, 5 regions)
 
 ## What's covered
@@ -29,7 +29,7 @@ Python, pandas, matplotlib, seaborn, Jupyter Notebook
 pip install pandas numpy matplotlib seaborn jupyter
 jupyter notebook EDA_Retail_Sales.ipynb
 ```
-Or open directly — the notebook is already fully executed with all outputs saved.
+Or open directly - the notebook is already fully executed with all outputs saved.
 
 ## Note on data
 The dataset used here is synthetically generated to closely mimic a real-world retail sales
